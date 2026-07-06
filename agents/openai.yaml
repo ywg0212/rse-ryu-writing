@@ -1,0 +1,4 @@
+interface:
+  display_name: "RSE Ryu Writing"
+  short_description: "RSE manuscript style for the Ryu group"
+  default_prompt: "Use $rse-ryu-writing to revise this remote sensing manuscript section in the Ryu group style for Remote Sensing of Environment."
