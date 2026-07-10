@@ -190,6 +190,14 @@ Use a compact structure:
 
 Avoid introducing new citations or new claims.
 
+For TRACE-like conclusions, start with the concrete capability rather than a generic method label: daily, gap-free, 10 m LAI and LCC maps from intermittent Sentinel-2 observations for user-defined regions or periods. Compress the method description to the essential logic that made this capability possible, such as quality-controlled retrieval, temporal-spatial reconstruction, residual screening, smoothing, and daily interpolation. Do not repeat the full Methods chain.
+
+The accuracy sentence should match the actual contribution. If the strongest finding is preserved accuracy with improved temporal and spatial continuity, write "maintained or slightly improved agreement" rather than presenting the work as a large accuracy-improvement study. Include compact R2 and RMSE values only when the final table values are confirmed.
+
+After the accuracy evidence, state the second-layer contribution: continuous seasonal trajectories and retention of 10 m Sentinel-2 spatial texture. This sentence should make clear that gap filling improved usability without erasing field-scale spatial detail.
+
+End with a focused broader implication, such as on-demand or near-real-time monitoring of canopy structure and leaf biochemical status at field-relevant spatial resolution. Avoid long application lists unless each application has been prepared in the manuscript.
+
 ## Response Letter
 
 Start with a short summary that says the revisions strengthened the manuscript's key findings and conclusions.
