@@ -1,0 +1,7 @@
+interface:
+  display_name: "RSE/Ryu Methods"
+  short_description: "RSE reproducible Methods prose"
+  default_prompt: "Use $rse-ryu-methods to polish this Methods section in RSE/Ryu style."
+
+policy:
+  allow_implicit_invocation: true

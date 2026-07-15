@@ -1,0 +1,7 @@
+interface:
+  display_name: "RSE/Ryu Abstract"
+  short_description: "RSE abstract story and compression"
+  default_prompt: "Use $rse-ryu-abstract to rewrite this abstract in RSE/Ryu style."
+
+policy:
+  allow_implicit_invocation: true

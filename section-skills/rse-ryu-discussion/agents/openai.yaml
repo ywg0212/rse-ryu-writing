@@ -1,0 +1,7 @@
+interface:
+  display_name: "RSE/Ryu Discussion"
+  short_description: "RSE Discussion logic and implications"
+  default_prompt: "Use $rse-ryu-discussion to rewrite this Discussion paragraph in RSE/Ryu style."
+
+policy:
+  allow_implicit_invocation: true

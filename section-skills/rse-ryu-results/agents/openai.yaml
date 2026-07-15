@@ -1,0 +1,7 @@
+interface:
+  display_name: "RSE/Ryu Results"
+  short_description: "RSE objective Results reporting"
+  default_prompt: "Use $rse-ryu-results to revise this Results section in RSE/Ryu style."
+
+policy:
+  allow_implicit_invocation: true

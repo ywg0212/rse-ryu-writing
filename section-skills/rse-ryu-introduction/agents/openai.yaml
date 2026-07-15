@@ -1,0 +1,7 @@
+interface:
+  display_name: "RSE/Ryu Introduction"
+  short_description: "RSE introduction gap and objective logic"
+  default_prompt: "Use $rse-ryu-introduction to restructure this Introduction in RSE/Ryu style."
+
+policy:
+  allow_implicit_invocation: true

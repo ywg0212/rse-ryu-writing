@@ -1,0 +1,7 @@
+interface:
+  display_name: "RSE/Ryu Title"
+  short_description: "RSE title and contribution framing"
+  default_prompt: "Use $rse-ryu-title to revise this title for an RSE manuscript."
+
+policy:
+  allow_implicit_invocation: true

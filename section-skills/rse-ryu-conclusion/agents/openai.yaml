@@ -1,0 +1,7 @@
+interface:
+  display_name: "RSE/Ryu Conclusion"
+  short_description: "RSE conclusion contribution synthesis"
+  default_prompt: "Use $rse-ryu-conclusion to polish this Conclusion in RSE/Ryu style."
+
+policy:
+  allow_implicit_invocation: true
